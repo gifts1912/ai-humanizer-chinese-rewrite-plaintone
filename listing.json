@@ -1,0 +1,86 @@
+{
+  "name": "plaintone",
+  "displayName": "AI Humanizer & Chinese Rewrite · PlainTone",
+  "displayNameShort": "AI Humanizer · PlainTone",
+  "displayNameZh": "去AI味改写与文章润色 · PlainTone",
+  "displayNameMiniZh": "去AI味·PlainTone",
+  "description": "AI humanizer and Chinese rewrite: flag sentences with machine-written patterns in Chinese text, say why, rewrite only those while numbers, quotes and names are checked, and export Word with tracked changes. Detection runs on your computer.",
+  "descriptionZh": "去AI味改写与文章润色：逐句标出AI腔和AI痕迹（套话开头、排比堆叠、空泛总结），说明原因后只改写这些句子，核对数字和引语不丢，输出带修订痕迹的 Word；检测规则在本机运行。",
+  "capabilities": [
+    "Highlight sentences with machine-written patterns and say which pattern each one hits",
+    "Rewrite only the flagged sentences; numbers, quotes and names must survive the rewrite",
+    "Output a Word file with tracked changes and a before/after view",
+    "Run the pattern detection locally with rules you can read",
+    "Works on Word, Markdown and plain text"
+  ],
+  "capabilitiesZh": [
+    "逐句标出有 AI 腔的句子，并说明命中了哪种模式",
+    "只改写被标出的句子，数字、引语和专有名词必须保留",
+    "输出带修订痕迹的 Word，并给出前后对照",
+    "模式检测在本机按可读的规则运行",
+    "支持 Word、Markdown 和纯文本"
+  ],
+  "keywords": [
+    "去AI味",
+    "AI味",
+    "AI腔",
+    "AI痕迹",
+    "文章润色",
+    "改写",
+    "润色",
+    "ai humanizer",
+    "chinese rewrite",
+    "humanizer",
+    "ai writing",
+    "rewrite",
+    "chinese writing",
+    "tone",
+    "editing",
+    "copywriting",
+    "style",
+    "deepseek",
+    "mcp",
+    "plaintone",
+    "文案润色",
+    "口语化",
+    "公众号写作",
+    "humanizer-zh"
+  ],
+  "coreTerms": [
+    "humanizer"
+  ],
+  "githubTopics": [
+    "humanizer",
+    "ai-writing",
+    "rewriting",
+    "chinese",
+    "writing",
+    "editing",
+    "copywriting",
+    "style",
+    "nlp",
+    "tracked-changes",
+    "docx",
+    "text",
+    "productivity",
+    "dsh-plugin",
+    "deepseek",
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "claude-code",
+    "cursor"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/plaintone.html",
+  "repository": "https://github.com/zhiyuanvision-lang/ai-humanizer-chinese-rewrite-plaintone",
+  "packageNames": {
+    "harness": "dsh-ai-humanizer-chinese-rewrite-plaintone",
+    "mcp": "ai-humanizer-chinese-rewrite-plaintone-mcp"
+  },
+  "category": "productivity"
+}

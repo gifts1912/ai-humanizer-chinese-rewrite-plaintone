@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zhiyuanvision-lang/plaintone-humanizer",
+  "title": "AI Humanizer & Chinese Rewrite · PlainTone",
+  "description": "AI humanizer and Chinese rewrite: flag sentences with machine-written patterns in Chinese text,.",
+  "version": "0.1.0",
+  "websiteUrl": "https://zhiyuanv.com/plaintone.html",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/zhiyuanvision-lang/ai-humanizer-chinese-rewrite-plaintone/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/zhiyuanvision-lang/ai-humanizer-chinese-rewrite-plaintone",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ai-humanizer-chinese-rewrite-plaintone-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}

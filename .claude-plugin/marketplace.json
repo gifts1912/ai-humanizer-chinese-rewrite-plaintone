@@ -1,0 +1,46 @@
+{
+  "name": "plaintone-marketplace",
+  "owner": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "plugins": [
+    {
+      "name": "plaintone",
+      "source": "./packages/claude-plugin",
+      "description": "AI humanizer and Chinese rewrite: flag sentences with machine-written patterns in Chinese text, say why, rewrite only those while numbers, quotes and names are checked, and export Word with tracked changes. Detection runs on your computer.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Zhiyuan Vision",
+        "email": "contact@zhiyuanv.com",
+        "url": "https://zhiyuanv.com"
+      },
+      "license": "SEE LICENSE IN LICENSE.md",
+      "category": "productivity",
+      "homepage": "https://zhiyuanv.com/plaintone.html",
+      "repository": "https://github.com/zhiyuanvision-lang/ai-humanizer-chinese-rewrite-plaintone",
+      "keywords": [
+        "去AI味",
+        "AI味",
+        "AI腔",
+        "AI痕迹",
+        "文章润色",
+        "改写",
+        "润色",
+        "ai humanizer",
+        "chinese rewrite",
+        "humanizer",
+        "ai writing",
+        "rewrite",
+        "chinese writing",
+        "tone",
+        "editing",
+        "copywriting",
+        "style",
+        "deepseek",
+        "plaintone",
+        "文案润色"
+      ]
+    }
+  ]
+}

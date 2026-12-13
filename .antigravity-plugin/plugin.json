@@ -1,0 +1,46 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "plaintone",
+  "displayName": "AI Humanizer & Chinese Rewrite · PlainTone",
+  "version": "0.1.0",
+  "description": "AI humanizer and Chinese rewrite: flag sentences with machine-written patterns in Chinese text, say why, rewrite only those while numbers, quotes and names are checked, and export Word with tracked changes. Detection runs on your computer.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Use PlainTone in the current workspace",
+    "Run PlainTone on this project and open the interactive view"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/plaintone.html",
+  "repository": "https://github.com/zhiyuanvision-lang/ai-humanizer-chinese-rewrite-plaintone",
+  "license": "MIT",
+  "keywords": [
+    "去ai味",
+    "ai味",
+    "ai腔",
+    "ai痕迹",
+    "文章润色",
+    "改写",
+    "润色",
+    "ai humanizer",
+    "chinese rewrite",
+    "humanizer",
+    "ai writing",
+    "rewrite",
+    "chinese writing",
+    "tone",
+    "editing",
+    "copywriting",
+    "style",
+    "deepseek",
+    "mcp",
+    "plaintone",
+    "文案润色",
+    "口语化",
+    "公众号写作",
+    "humanizer-zh"
+  ]
+}
