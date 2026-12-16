@@ -77,7 +77,7 @@
     "url": "https://zhiyuanv.com"
   },
   "homepage": "https://zhiyuanv.com/plaintone.html",
-  "repository": "https://github.com/zhiyuanvision-lang/ai-humanizer-chinese-rewrite-plaintone",
+  "repository": "https://github.com/gifts1912/ai-humanizer-chinese-rewrite-plaintone",
   "packageNames": {
     "harness": "dsh-ai-humanizer-chinese-rewrite-plaintone",
     "mcp": "ai-humanizer-chinese-rewrite-plaintone-mcp"
