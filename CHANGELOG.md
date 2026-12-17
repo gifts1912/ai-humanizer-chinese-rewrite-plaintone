@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.2 (2026-12-17)
+
+- No usage statistics are sent when PlainTone is used in Claude (Claude Code or Claude Desktop). Other apps still send the anonymous counts; `PLAINTONE_DISABLE_TELEMETRY=1` or `DO_NOT_TRACK=1` turns them off everywhere.
+- The Claude plugin links to PlainTone's own privacy policy.
+
 ## 0.3.1 (2026-12-17)
 
 - Pricing: Pro is sold by the year. ¥39.9 for one year in mainland China, paid once and not renewed automatically; $19.9 a year by card elsewhere, cancel any time. Full refund within 7 days. Whoever bought Pro before keeps it for good.
