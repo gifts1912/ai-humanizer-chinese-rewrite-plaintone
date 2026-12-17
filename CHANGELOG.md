@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.3.1 (2026-12-17)
+
+- Pricing: Pro is sold by the year. ¥39.9 for one year in mainland China, paid once and not renewed automatically; $19.9 a year by card elsewhere, cancel any time. Full refund within 7 days. Whoever bought Pro before keeps it for good.
+- Buying shows the WeChat Pay code at once, also inside Claude and Antigravity. Pro unlocks on payment; linking an email comes afterwards.
+- The detection rules now follow two open-source detectors, chinese-de-ai-writing and stop-slop-zh, and were picked by measurement on public human and AI texts. New: sentence-initial 此外 / 然而 / 同时, 不仅…还…, 扮演…角色, 在…方面, and three sentences in a row with one skeleton.
+- No longer flagged, because people write them more often than AI does: four-character phrases in a row, idiom stacking, short triplets, and a question followed by its answer.
+- The summary also reports patterns of the whole draft (empty lead-ins before lists, numbered headings, too much bold). These are for reference and need no rewrite.
+- Sentences are no longer cut inside quotes, book titles or parentheses, such as 《摔跤吧！爸爸》.
+- Big5 and UTF-16 text files are read correctly; before, Big5 came out garbled and UTF-16 was refused.
+- Number plates and labelled WeChat IDs, QQ numbers and addresses are masked before text reaches the model.
+- Rule examples no longer show rewrites that add facts the original does not have.
+- Fixed: `plaintone install cursor` installs into Cursor only, the same as `--hosts cursor`; an unknown host name is an error (exit code 2) instead of installing everywhere. The same goes for `uninstall`.
+- Fixed: `plaintone serve <folder>` uses that folder, and a missing folder is reported instead of ignored.
+- Fixed: `scan` reports extra files instead of ignoring them.
+
 ## 0.2.1 (2026-12-16)
 
 - Fix: `npx ai-humanizer-chinese-rewrite-plaintone-mcp` starts on macOS and Linux again; the npm package was missing its Node launcher line.

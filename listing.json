@@ -5,7 +5,7 @@
   "displayNameZh": "去AI味改写与文章润色 · PlainTone",
   "displayNameMiniZh": "去AI味·PlainTone",
   "description": "AI humanizer and Chinese rewrite: flag sentences with machine-written patterns in Chinese text, say why, rewrite only those while numbers, quotes and names are checked, and export Word with tracked changes. Detection runs on your computer.",
-  "descriptionZh": "去AI味改写与文章润色：逐句标出AI腔和AI痕迹（套话开头、排比堆叠、空泛总结），说明原因后只改写这些句子，核对数字和引语不丢，输出带修订痕迹的 Word；检测规则在本机运行。",
+  "descriptionZh": "去AI味改写与文章润色：逐句标出AI腔和AI痕迹（套话开头、“不仅…还…”、空泛总结），说明原因后只改写这些句子，核对数字和引语不丢，输出带修订痕迹的 Word；检测规则在本机运行。",
   "capabilities": [
     "Highlight sentences with machine-written patterns and say which pattern each one hits",
     "Rewrite only the flagged sentences; numbers, quotes and names must survive the rewrite",
