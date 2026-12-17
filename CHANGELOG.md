@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 (2026-12-16)
+
+- Pricing: Pro is a one-time purchase again, ¥19.9 in mainland China and $5 elsewhere, with a full refund within 7 days.
+- Checking a draft is now free without limit. Without Pro you can also rewrite 3 sentences a day and export Markdown and plain text; more rewrites and Word export with tracked changes need Pro.
+- Word revisions are written with the open-source @usejunior/docx-core: soft hyphens are no longer lost, and sentences that share a run with a footnote or a picture can be rewritten.
+- Nested lists and list continuations in Markdown are checked; Chinese percentages and fractions (百分之三十, 三分之二) must survive a rewrite; more phone number formats are masked.
+- The page works right away when the billing service is slow or offline; buttons no longer wait for the account check.
+- The negation reminder no longer fires on words such as 不仅, 未来 or 非常, or when a sentence is deleted. File errors say what is wrong in plain words.
+
 ## 0.1.1 (2026-12-14)
 
 - Pricing: PlainTone Pro is now a subscription. ¥3.9 / month through WeChat Pay in mainland China, $19.9 / year by card elsewhere, renewed automatically until cancelled. New subscribers get a 7-day free trial after signing in and confirming the subscription; the first charge comes 7 days later. The no-account trial on this computer is gone, and so is the one-time purchase. Earlier one-time purchases remain valid forever.
