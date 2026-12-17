@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 (2026-12-16)
+
+- Fix: `npx ai-humanizer-chinese-rewrite-plaintone-mcp` starts on macOS and Linux again; the npm package was missing its Node launcher line.
+
 ## 0.2.0 (2026-12-16)
 
 - Pricing: Pro is a one-time purchase again, ¥19.9 in mainland China and $5 elsewhere, with a full refund within 7 days.

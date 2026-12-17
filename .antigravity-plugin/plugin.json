@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "plaintone",
   "displayName": "AI Humanizer & Chinese Rewrite · PlainTone",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "AI humanizer and Chinese rewrite: flag sentences with machine-written patterns in Chinese text, say why, rewrite only those while numbers, quotes and names are checked, and export Word with tracked changes. Detection runs on your computer.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
