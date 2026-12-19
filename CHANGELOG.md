@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.5 (2026-12-19)
+
+- DeepSeek Harness: the npm package now names its source repository, which the in-app plugin market needs to list PlainTone.
+
 ## 0.3.4 (2026-12-18)
 
 - The page follows the host's light or dark colours.
