@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.3.10 (2026-12-22)
+
+- The Pro window is shorter: it no longer links to the page of the plugin you already have.
+- New users see one recommendation of NoteHandoff, our free AI notes app, the first time they open the panel. It appears once per computer, and "don't recommend this" turns it off.
+- Recommendations of NoteHandoff share one card design.
+- Rewrites read more naturally: your agent gets clearer writing guidance, can merge neighbouring sentences that say the same thing, and reads the changed paragraphs once more before exporting.
+- When the rules flag few sentences, your agent now offers to read the whole draft and look for what they missed. Text you pasted into the chat is read right away.
+- New checks: ordinary words that disappeared without a replacement, a "she", "he" or "I" the draft never used, and broken sentences.
+- Fixed: when a second version of an accepted rewrite failed the checks, the accepted one was lost.
+- Fixed: some agents (Claude Code, for one) never saw the writing guidance, the free limit, the price and the offer to read the whole draft, because they only pass on structured results.
+- The full text of a file only reaches your agent after you agree. Pasted text needs no question.
+- Fixed on the page: a half-typed rewrite is no longer lost when you submit another sentence, and a rewrite that is sent back stays open for editing.
+- Fixed on the page: pasting text after picking a file now checks the pasted text; double-clicking a button counts once; record times are local; sentences sent back are no longer counted twice.
+- Fixed: a rewrite that says something was done "as planned" (按计划做完了) was sent back as if it had not happened yet.
+- The page follows the editor's light or dark theme in VS Code, scrolls to the result after a check, says where an export went, and has clearer buttons in dark mode.
+
 ## 0.3.9 (2026-12-22)
 
 - The anonymous usage counts now include how many sentences were flagged, accepted, sent back or kept, the kind of draft (Word, Markdown, text or pasted), and how often a free limit was reached. Never the text or the file name. In Claude no counts are sent.
