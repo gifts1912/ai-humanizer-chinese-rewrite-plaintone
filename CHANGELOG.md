@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.8 (2026-12-22)
+
+- Fixed: where the app does not let PlainTone write to your home folder (a sandboxed agent, for example), signing in with a correct code looked like a failure and Pro stayed off. The sign-in is now kept in a private temporary folder, or in memory, and the account panel tells you when it may not last.
+- Rewrites that turn the meaning around (higher/lower, swapped numbers, will/already) are sent back; unclear ones are checked against the original.
+- 36 detection rules instead of 21, and your model can point out sentences the rules miss.
+- Your writing style: keep up to 3 of your own older pieces, on this computer only, for rewrites to follow.
+- Before and after figures for the draft. They are not the detection rate of CNKI or any other service.
+- After paying you are back at the draft you were working on.
+- The WeChat transaction ID field no longer says every ID starts with 42000.
+
 ## 0.3.7 (2026-12-21)
 
 - VS Code: the card payment page opens beside the panel instead of over it, so paying no longer hides the panel (with two or more editor groups open it takes a tab as before).
