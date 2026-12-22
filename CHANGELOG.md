@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.9 (2026-12-22)
+
+- The anonymous usage counts now include how many sentences were flagged, accepted, sent back or kept, the kind of draft (Word, Markdown, text or pasted), and how often a free limit was reached. Never the text or the file name. In Claude no counts are sent.
+
 ## 0.3.8 (2026-12-22)
 
 - Fixed: where the app does not let PlainTone write to your home folder (a sandboxed agent, for example), signing in with a correct code looked like a failure and Pro stayed off. The sign-in is now kept in a private temporary folder, or in memory, and the account panel tells you when it may not last.
