@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "ai-humanizer-chinese-rewrite-plaintone-mcp@0.3.10",
+        "ai-humanizer-chinese-rewrite-plaintone-mcp@0.3.11",
         "mcp"
       ]
     }

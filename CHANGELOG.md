@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.11 (2026-12-23)
+
+- New: rewrite the whole draft. Say "rewrite this paper with PlainTone" once; the body is rewritten paragraph by paragraph while headings, tables, formulas, captions and references stay. Numbers, units, citation marks, terms and the meaning are checked in every paragraph; one that fails twice keeps its original text. Word drafts come back as a clean copy and one with tracked changes.
+- New: give it a PaperPass AIGC report (the Word version with coloured text, or the offline web version) and only the marked paragraphs are rewritten. The report is read on this computer.
+- One paragraph a day of a whole-draft rewrite is free, to see the result first; the rest is part of Pro. The price is unchanged.
+- The page has a "rewrite the whole draft" button that does all of it: your own model rewrites the draft to the end (the one chosen in DeepSeek Harness, the editor's own model in VS Code, or a signed-in Claude Code, Codex or Cursor command line), with progress, a stop button and a way to continue. Drafts picked from the workspace are written next to the original. When no model can be called directly, the page gives one line to send in the chat.
+- After paying in the page, the rest of the draft is rewritten without another click.
+- The notes about detection services under the figures, in the Pro window and in the replies are gone; the figures just say they come from local rules.
+- Slogans such as 携手共进 and 谱写崭新篇章 are now flagged. Removing 不可或缺 or 无缝 no longer brings a warning about a lost negation.
+- Deleting a whole paragraph in a Markdown or text file no longer leaves extra blank lines or an empty bullet.
+
 ## 0.3.10 (2026-12-22)
 
 - The Pro window is shorter: it no longer links to the page of the plugin you already have.
