@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.12 (2026-12-23)
+
+- Whole-draft rewriting changes much more of each paragraph: the model gets one paragraph at a time in DeepSeek Harness (three elsewhere) and clearer instructions to write it again instead of polishing it.
+- After writing a paragraph, the model compares it with the original point by point and corrects what it got wrong: a claim tied to the wrong thing, a lost condition, a changed degree of certainty, a broken sentence. Only small corrections are taken, so the paragraph does not drift back to the original wording.
+- More paragraphs are written at once and nobody waits for the slowest one: a 17,000-character paper that did not finish in 14 minutes now takes about 16 with the extra comparison included.
+- A timeout or a dropped connection no longer stops the run at once: the same paragraph is asked again up to three times.
+- In DeepSeek Harness the whole draft is always rewritten by DeepSeek Flash, whichever model the chat uses: V4 Pro took more than twice as long and changed less. With another provider's models, the one chosen in the chat is used.
+- Page references inside citations, like "p. 25", are kept as written, and half-width brackets stay half-width.
+- Fixed two false alarms of the meaning check (大于 1 的因子有 7 个 → 7 个因子大于 1; 延长了 0.3 ms → 多 0.3 ms).
+- Fixed on the page: the Stop button no longer stays next to the finished result.
+
 ## 0.3.11 (2026-12-23)
 
 - New: rewrite the whole draft. Say "rewrite this paper with PlainTone" once; the body is rewritten paragraph by paragraph while headings, tables, formulas, captions and references stay. Numbers, units, citation marks, terms and the meaning are checked in every paragraph; one that fails twice keeps its original text. Word drafts come back as a clean copy and one with tracked changes.
