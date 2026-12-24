@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.14 (2026-12-24)
+
+- When a rewrite started in an AI chat stops at a paid step, the reply now says where it stopped, how much of the draft is left and the price, with one link to open Pro and finish the draft. In DeepSeek Harness the side panel opens by itself on that draft, with the Pro window showing.
+- Opening the panel while a draft is waiting shows the Pro window once. Closing it leaves a reminder bar; "Not now" hides the bar and you are not asked about that draft again.
+- The Pro window says how much of this draft is left and what you get after paying. The price and the refund note appear once.
+- After paying, the stopped draft is finished without another click.
+- A Pro window that opens by itself no longer takes the keyboard away from the box you are typing in.
+- Prices, the free amounts and what needs Pro are unchanged.
+
 ## 0.3.13 (2026-12-23)
 
 - Fixed: when an AI agent ran this tool from a conversation, the anonymous usage count was not sent. Nothing is sent from Claude, as before.
