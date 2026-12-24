@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.13 (2026-12-23)
+
+- Fixed: when an AI agent ran this tool from a conversation, the anonymous usage count was not sent. Nothing is sent from Claude, as before.
+
 ## 0.3.12 (2026-12-23)
 
 - Whole-draft rewriting changes much more of each paragraph: the model gets one paragraph at a time in DeepSeek Harness (three elsewhere) and clearer instructions to write it again instead of polishing it.
