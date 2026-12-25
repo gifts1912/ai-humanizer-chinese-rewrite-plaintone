@@ -12,7 +12,7 @@ AI humanizer and Chinese rewrite: polish Chinese drafts by flagging machine-writ
 
 # 去AI味改写与文章润色 · PlainTone
 
-两种用法：把整篇中文稿件按段落重新写一遍，或者逐句标出AI腔和AI痕迹，说明原因后只改这些句子，做文案润色并把套话改得更口语化。Word 稿给出带修订痕迹的副本，另给前后对照。命中只说明句子有常见套路，不能证明是不是 AI 写的；结果仅供参考，请通读后再用。
+两种用法：把整篇中文稿件按段落重新写一遍，或者逐句标出AI腔和套话，说明原因后只改这些句子，做文案润色并把套话改得更口语化。Word 稿给出带修订痕迹的副本，另给前后对照。命中只说明句子有常见套路，不能证明是不是 AI 写的；结果仅供参考，请通读后再用。
 
 ## Install
 
@@ -43,7 +43,7 @@ The same program also runs as `plaintone mcp` after install. Files stay on this 
   - Word（.docx）：在原文件旁边生成 `<原名>-PlainTone修订.docx`，每处改动是修订（作者 PlainTone），在 Word 或 WPS 的“审阅”里逐条接受或拒绝；整篇重写另有一份直接改好的 `<原名>-改写.docx`。只替换改动的字，格式沿用；落在域、图片或已有修订里的句子不写修订，在对照表里列出。写完会回读核对：接受修订得到改写，拒绝修订还原原文，文件的其他部分逐字节不变。
   - Markdown、纯文本：生成 `<原名>-改写.md` / `.txt`，标题、列表、代码块、链接和行尾保持原样。
   - 都另附 `<原名>-改写对照.md`：每句的原文、命中、改写（删除线和加粗标出差异）。原文件不会被覆盖。
-- **AI 生成内容标识**：“本文由 AI 生成/辅助生成”这类标识不标出、不许改；Word 的文档属性等其他部分不动。
+- **AI 生成内容标识**：“本文由 AI 生成/辅助生成”“（AI生成）”“由豆包生成”这类标识不标出、不许改；论文里单独成节的“人工智能使用声明”整节不动；Word 的文档属性等其他部分不动。
 
 支持 .docx、.md、.txt（UTF-8、UTF-16、GBK 或 Big5）和粘贴的文字。旧版 .doc / .wps 请先另存为 .docx；PDF 请先转成 .docx。
 
@@ -116,7 +116,7 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[i18n Missing Keys & Locale Sync · GlotGrid](https://github.com/gifts1912/GlotGrid)** — 国际化漏翻检查与硬编码扫描 · GlotGrid
 
 <details>
-<summary>All 33 plugins · 全部 33 个插件</summary>
+<summary>All 34 plugins · 全部 34 个插件</summary>
 
 - **[Visual Regression & E2E Testing · ProofStage](https://github.com/gifts1912/ProofStage)** — 视觉回归测试与截图对比 · ProofStage
 - **[Visual Data Pipeline & DAG Workflow · WireDag](https://github.com/gifts1912/WireDag)** — 可视化工作流与数据管道增量重跑 · WireDag
@@ -129,6 +129,7 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[Duplicate Invoice & Expense Report · InvoSift](https://github.com/gifts1912/invoice-duplicate-expense-report-invosift)** — 电子发票查重与报销表 · InvoSift
 - **[AIGC Check & AI Detector · AigcCheck](https://github.com/gifts1912/aigc-check-ai-detector-aigccheck)** — 论文AI率自查与论文改写 · AigcCheck
 - **[Thesis Defense PPT & Slides · DefenseDeck](https://github.com/gifts1912/thesis-defense-ppt-defensedeck)** — 论文答辩PPT与开题报告PPT · DefenseDeck
+- **[Research Paper & PDF Translator · PaperLucid](https://github.com/gifts1912/pdf-translator-research-paper-translation-bilingual-paperlucid)** — 英文论文翻译与PDF文献翻译 · PaperLucid
 - **[Journal Figure & Three-Line Table · PaperPlot](https://github.com/gifts1912/scientific-figure-three-line-table-paperplot)** — 论文作图与三线表 · PaperPlot
 - **[Thesis Format & Word Template · ThesisFit](https://github.com/gifts1912/thesis-format-word-template-thesisfit)** — 毕业论文排版与论文格式调整 · ThesisFit
 - **[Resume Optimizer & JD Match · CVTailor](https://github.com/gifts1912/resume-optimizer-jd-match-cvtailor)** — 简历优化与JD岗位匹配 · CVTailor

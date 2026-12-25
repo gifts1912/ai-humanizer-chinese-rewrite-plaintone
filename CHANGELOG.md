@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.15 (2026-12-24)
+
+- Labels that say a text was made with AI are now kept in more forms: with a tool's name (本文由 DeepSeek 生成, 由豆包AI生成), in brackets (（AI生成）) and on a line of their own. Before, some of these could be rewritten.
+- A section such as “人工智能使用声明” is left exactly as it is, wherever it stands in the paper. Before, a whole-draft rewrite could change it when it came before the references.
+- PlainTone is for improving how a text reads. Its instructions for AI assistants no longer offer to lower an AI-detection rate.
+
 ## 0.3.14 (2026-12-24)
 
 - When a rewrite started in an AI chat stops at a paid step, the reply now says where it stopped, how much of the draft is left and the price, with one link to open Pro and finish the draft. In DeepSeek Harness the side panel opens by itself on that draft, with the Pro window showing.
