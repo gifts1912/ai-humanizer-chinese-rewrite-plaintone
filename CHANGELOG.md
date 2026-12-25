@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.3.18 (2026-12-25)
+
+- Fixed: whole-draft rewriting hardly worked on drafts written as lists (work summaries, plans, sales reports). List items that are full sentences are now rewritten like paragraphs; their numbers and bold labels stay as they are. Before, such a draft was refused, or its few marked sentences were turned down until the original was kept.
+- Single sentences left in a whole-draft rewrite now come with their own instructions, which name the words that have to go.
+- Fewer good rewrites are turned down: 有没有提升, 未见增加, 比短期研究高 are no longer read as the opposite, and 同比 may be written out as 比去年.
+- The anonymous usage counts now include why a rewrite was turned down (five categories) and whether a whole-draft run failed. They hold no text and no file names.
+- Fixed: in the DeepSeek Harness desktop app, syncing a website payment first said "popup blocked". The browser now opens at once.
+- After paying, a check for Pro that fails (a dropped connection, for example) is repeated within seconds instead of a minute.
+- Fixed: with two PlainTone panels open in DeepSeek Harness, the same draft was rewritten twice after paying, using more of your model quota.
+- Fixed: on a slow start, the example or the automatic check could cover a rewrite you had just started, hiding its progress and the payment window.
+- Opening a second draft while another is being rewritten now shows the second one, with a link back to the first. Both can be rewritten at the same time.
+- Fixed: in Word drafts, a bold label that ends with a full stop (“第一，梳理理论基础与文献。”) was rewritten with its paragraph, and the bold could spread into the text. Bold labels at the start of a paragraph now stay as they are.
+- Narrow panels no longer scroll sideways, the progress count leaves out paragraphs with sentences still to do, and more of the English interface is in English.
+- DeepSeek Harness: PlainTone has a card on the "+" page of the side panel that says what it does. Several plugins now share one welcome message, and a session moved into its Git worktree keeps PlainTone on the right folder.
+- With pasted text, the main button now reads "Rewrite this text".
+
 ## 0.3.17 (2026-12-25)
 
 - Fixed: exporting a Word draft in which nothing had been rewritten asked for Pro, and after paying gave a file equal to the original. Now nothing is charged and nothing is written; you are told to rewrite first. An AI assistant uses the free rewrites before it offers the export.

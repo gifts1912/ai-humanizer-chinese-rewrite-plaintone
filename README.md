@@ -56,7 +56,7 @@ The same program also runs as `plaintone mcp` after install. Files stay on this 
 | --- | --- |
 | Cursor、Claude Code、Codex | `node dist/bin/plaintone.cjs install` 登记 MCP 服务，对模型说“帮我把这篇稿子去去 AI 味”。工具：`rewrite_document`（整篇重写）、`scan_ai_tone`、`get_rewrite_batch`、`submit_rewrites`、`review_full_text`、`suggest_sentences`、`voice_samples`、`export_rewrite`、`list_tone_rules`、`open_plaintone_panel` |
 | DeepSeek Harness | 插件包 `dsh-ai-humanizer-chinese-rewrite-plaintone`：模型技能、原生工具（`plaintone_*`）、打开 .docx/.md/.txt 时右侧栏的 PlainTone 按钮、“体验示例”、`/plaintone file=<稿件>` 指令 |
-| 本机页面 | `plaintone serve`：选稿件或粘贴文字，点“整篇重写”就由你自己的模型一直改到出结果，可以随时停、接着改（找不到能直接用的模型时，页面给一句话，发到对话里即可）；或者只查 AI 腔句子，看高亮和原因，人工改写、保留或删掉，下载结果和对照表；“一键示例”用的是随包的虚构稿件 |
+| 本机页面 | `plaintone serve`：选稿件点“整篇重写”，或粘贴文字点“改写这段文字”，就由你自己的模型一直改到出结果，可以随时停、接着改（找不到能直接用的模型时，页面给一句话，发到对话里即可）；或者只查 AI 腔句子，看高亮和原因，人工改写、保留或删掉，下载结果和对照表；“一键示例”用的是随包的虚构稿件 |
 | 命令行 | 见下 |
 
 ```sh
