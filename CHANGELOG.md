@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.16 (2026-12-24)
+
+- Removed: rewriting only the paragraphs marked in an AI-detection report. PlainTone improves how a text reads; it does not work from detection reports. Rewriting a whole draft or single sentences is unchanged.
+
 ## 0.3.15 (2026-12-24)
 
 - Labels that say a text was made with AI are now kept in more forms: with a tool's name (本文由 DeepSeek 生成, 由豆包AI生成), in brackets (（AI生成）) and on a line of their own. Before, some of these could be rewritten.

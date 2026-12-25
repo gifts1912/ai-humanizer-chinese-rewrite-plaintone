@@ -31,7 +31,6 @@ The same program also runs as `plaintone mcp` after install. Files stay on this 
 ## 能做什么
 
 - **整篇重写**：想把整篇稿子改得不像机器写的，就在页面上选好稿件、点“整篇重写”，或者对模型说“用 PlainTone 把这篇论文整篇改写”。中间不用再管：正文按段落重新组织，标题、目录、图表题注、公式、表格、参考文献、声明和致谢不动；每段都核对数字、单位、引用标号、公式位置、专有名词和意思，没通过的带着原因重写一次，还不行就只改里面的套话句或保留原文。改完直接给结果：Word 出两份，一份改好的、一份带修订痕迹的，另附对照表，并告诉你换掉了多少字、哪些段落没动、哪几处要看一眼。
-- **按检测报告改（可选）**：有 PaperPass 的“Word 标红版”或离线网页版 AIGC 报告时，一起给它，只重写标红的段落。报告只在本机读。
 - **逐句标出**：按 36 条可读的规则检查每一句：套话开头与连接词（随着…的发展、在当今…时代、综上所述、首先…其次…、句首的“此外”“然而”）、“值得注意的是”“归根结底”类提示语、“无论是…还是…”“既能…又能…”式排比、“不仅仅是…更是…”和“不是…而是…”、空泛拔高（具有重要意义、开启新篇章、赋能）、公众号和小红书里的种草套话与文艺腔（强烈推荐给每一位…、充满了…的气息、遇见更好的自己）、破折号和提示冒号、连续三句同一个骨架、翻译腔（在…方面）、模糊归因（研究表明、专家指出）、聊天腔残留（希望对你有帮助、评论区告诉我）、格式痕迹。每处命中都给出片段、原因和改前改后示例。规则对齐四个 MIT 许可的开源项目（chinese-de-ai-writing、stop-slop-zh、aiwei、deslop），按人写稿和 AI 稿的实测结果取舍；空引子加列表、序号小标题、加粗过多另作整篇提示，不逐句改。
 - **先问要不要通读全文**：新模型写的公众号、小红书稿里，多数句子没有固定套话，规则标不出来。标出的句子不多时，智能体会主动建议把全文（个人信息先换成代号）通读一遍，由它提名漏掉的句子并写原因；粘贴在对话里的文字直接读。这些句子标成“模型建议”，编号以 M 开头，和规则命中分开计数，最多补全文的三成（短稿最多 10 句）；改写照样逐条核对，免费额度也照样算。
 - **合并重复的句子**：同一段里挨着的几句说的是一件事时，可以合成一句或换个顺序；合并的每一句各算一次免费额度。全部改完后，智能体再把改过的段落通读一遍，找病句和断开的衔接。
@@ -61,7 +60,7 @@ The same program also runs as `plaintone mcp` after install. Files stay on this 
 | 命令行 | 见下 |
 
 ```sh
-plaintone whole 论文.docx --agreed [--report 检测报告.docx] --json  # 整篇重写：给出第一批段落；submit 之后自动给下一批，最后写出文件
+plaintone whole 论文.docx --agreed --json  # 整篇重写：给出第一批段落；submit 之后自动给下一批，最后写出文件
 plaintone scan 稿件.docx --json [--keep "术语A,术语B"]     # 标出句子，给出第一批（粘贴的文字用 --text "..."）
 plaintone submit --job <编号> --rewrites rewrites.json --json  # 交改写，逐条核对（- 表示从标准输入读）
 plaintone batch --job <编号> --json                          # 下一批（含被退回的）
@@ -116,7 +115,7 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[i18n Missing Keys & Locale Sync · GlotGrid](https://github.com/gifts1912/GlotGrid)** — 国际化漏翻检查与硬编码扫描 · GlotGrid
 
 <details>
-<summary>All 34 plugins · 全部 34 个插件</summary>
+<summary>All 33 plugins · 全部 33 个插件</summary>
 
 - **[Visual Regression & E2E Testing · ProofStage](https://github.com/gifts1912/ProofStage)** — 视觉回归测试与截图对比 · ProofStage
 - **[Visual Data Pipeline & DAG Workflow · WireDag](https://github.com/gifts1912/WireDag)** — 可视化工作流与数据管道增量重跑 · WireDag
@@ -127,7 +126,6 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[ER Diagram & SQL Migration Risk · SchemaDock](https://github.com/gifts1912/SchemaDock)** — 数据库ER图与SQL迁移风险检查 · SchemaDock
 - **[Citation & Reference Checker · CiteProof](https://github.com/gifts1912/citation-reference-checker-citeproof)** — 参考文献核查与虚假引用检查 · CiteProof
 - **[Duplicate Invoice & Expense Report · InvoSift](https://github.com/gifts1912/invoice-duplicate-expense-report-invosift)** — 电子发票查重与报销表 · InvoSift
-- **[AIGC Check & AI Detector · AigcCheck](https://github.com/gifts1912/aigc-check-ai-detector-aigccheck)** — 论文AI率自查与论文改写 · AigcCheck
 - **[Thesis Defense PPT & Slides · DefenseDeck](https://github.com/gifts1912/thesis-defense-ppt-defensedeck)** — 论文答辩PPT与开题报告PPT · DefenseDeck
 - **[Research Paper & PDF Translator · PaperLucid](https://github.com/gifts1912/pdf-translator-research-paper-translation-bilingual-paperlucid)** — 英文论文翻译与PDF文献翻译 · PaperLucid
 - **[Journal Figure & Three-Line Table · PaperPlot](https://github.com/gifts1912/scientific-figure-three-line-table-paperplot)** — 论文作图与三线表 · PaperPlot
