@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.17 (2026-12-25)
+
+- Fixed: exporting a Word draft in which nothing had been rewritten asked for Pro, and after paying gave a file equal to the original. Now nothing is charged and nothing is written; you are told to rewrite first. An AI assistant uses the free rewrites before it offers the export.
+- Fixed: a whole-draft rewrite skipped paragraphs of a single sentence, so posts written one sentence per paragraph were hardly changed. They are now rewritten like any other paragraph. Very short lines and lines that introduce a list stay as they are.
+- The whole-draft result no longer says "0 of 0 parts" or suggests a stronger model when a draft has no paragraph to rewrite.
+- Fixed: on Windows, commands run inside an agent's sandbox could fail because PlainTone's folder is read-only there. They now use a temporary folder, and the panel finds the draft that stopped there.
+- Fixed: in DeepSeek Harness a second PlainTone tab could open when the free paragraph was done.
+- Fixed: DeepSeek Harness sometimes reloads the panel by itself, most often on Windows. The panel used to check the draft again from the start, losing sight of a running or finished rewrite and of the payment window. It now returns to the same draft, its progress or result, and the open payment window; after paying it goes on with the step that was waiting.
+- A one-sentence paragraph that keeps its stock phrase after a rewrite is no longer counted as rewritten; it is written again.
+- Clearer messages for an empty file and for a model that cannot be reached; the previous draft's result is hidden when a new file cannot be read.
+
 ## 0.3.16 (2026-12-24)
 
 - Removed: rewriting only the paragraphs marked in an AI-detection report. PlainTone improves how a text reads; it does not work from detection reports. Rewriting a whole draft or single sentences is unchanged.
