@@ -2,6 +2,8 @@
 
 AI humanizer and Chinese rewrite: polish Chinese drafts by flagging machine-written sentences, saying why, and rewriting only those. Numbers, quotes and names are checked; exports Word with tracked changes. Detection runs locally.
 
+![PlainTone Overview](https://www.zhiyuanv.com/gifs/concept-plaintone-en.gif)
+
 ## Features
 
 - Highlight sentences with machine-written patterns and say which pattern each one hits
@@ -13,6 +15,8 @@ AI humanizer and Chinese rewrite: polish Chinese drafts by flagging machine-writ
 # 去AI味改写与文章润色 · PlainTone
 
 两种用法：把整篇中文稿件按段落重新写一遍，或者逐句标出AI腔和套话，说明原因后只改这些句子，做文案润色并把套话改得更口语化。Word 稿给出带修订痕迹的副本，另给前后对照。命中只说明句子有常见套路，不能证明是不是 AI 写的；结果仅供参考，请通读后再用。
+
+![PlainTone 中文去 AI 味演示](https://www.zhiyuanv.com/gifs/concept-plaintone-zh.gif)
 
 ## Install
 
@@ -80,7 +84,7 @@ plaintone list                                               # 最近的记录
 
 检查、让模型通读补找都不限次；每天免费改 3 句，整篇重写免费试 1 段。开通 Pro 后整篇重写和逐句改写都不限量，还能导出 Word。付款后自动回到刚才的稿件，接着核对存下的改写；整篇重写回到对话说“继续改完”。
 
-国内 ¥39.9 用一年，微信一次付款，到期不自动续费；海外 $19.9/年，银行卡按年自动续费，可随时取消。付款后 7 天内可以无理由全额退款。以前买断的用户永久有效。价格以 https://zhiyuanv.com/plaintone.html 为准。
+国内 ¥39.9 用一年，微信一次付款，到期不自动续费；海外 $19.9/年，银行卡按年自动续费，可随时取消。以前买断的用户永久有效。价格以 https://zhiyuanv.com/plaintone.html 为准。
 
 ## 局限
 

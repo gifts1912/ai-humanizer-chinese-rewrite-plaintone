@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.19 (2026-12-26)
+
+- Account panel, upgrade dialog, checkout views and CLI stop messages now present streamlined annual pass and overseas subscription terms without in-panel self-service refund controls or 7-day refund notices.
+- DeepSeek Harness: enriched the plugin showcase with animated workflow previews, screenshot gallery metadata (`screenshots.json`) and root `cordis.patch.yml` bundle discovery, and synchronized `<html lang="en">` when running in English environments.
+- Updated VS Code Marketplace categories for clearer discovery under AI, Linters and Formatters.
+
 ## 0.3.18 (2026-12-25)
 
 - Fixed: whole-draft rewriting hardly worked on drafts written as lists (work summaries, plans, sales reports). List items that are full sentences are now rewritten like paragraphs; their numbers and bold labels stay as they are. Before, such a draft was refused, or its few marked sentences were turned down until the original was kept.
