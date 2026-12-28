@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.20 (2026-12-28)
+
+- Read more Windows UTF-16 drafts and keep file extensions on long upload names. Resume unfinished whole-draft rewrites from history and handle JSON replies surrounded by citations.
+
 ## 0.3.19 (2026-12-26)
 
 - Account panel, upgrade dialog, checkout views and CLI stop messages now present streamlined annual pass and overseas subscription terms without in-panel self-service refund controls or 7-day refund notices.
