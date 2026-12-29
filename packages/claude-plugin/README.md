@@ -1,6 +1,6 @@
 # AI Humanizer & Chinese Rewrite · PlainTone
 
-AI humanizer and Chinese rewrite: polish Chinese drafts by flagging machine-written sentences, saying why, and rewriting only those. Numbers, quotes and names are checked; exports Word with tracked changes. Detection runs locally.
+AI humanizer and Chinese copywriting rewrite: flag machine-written sentences and clichés locally, rewrite only flagged lines to polish style while locking numbers, quotes and names, and export tracked-changes Word.
 
 ## Documentation
 
