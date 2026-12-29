@@ -2,7 +2,7 @@
 
 AI humanizer and Chinese copywriting rewrite: flag machine-written sentences and clichés locally, rewrite only flagged lines to polish style while locking numbers, quotes and names, and export tracked-changes Word.
 
-![PlainTone Overview](https://www.zhiyuanv.com/gifs/concept-plaintone-en.gif)
+![PlainTone Live UI Demo](https://www.zhiyuanv.com/gifs/demo-plaintone-en.gif)
 
 ## Features
 
@@ -16,7 +16,7 @@ AI humanizer and Chinese copywriting rewrite: flag machine-written sentences and
 
 两种用法：把整篇中文稿件按段落重新写一遍，或者逐句标出AI腔和套话，说明原因后只改这些句子，做文案润色并把套话改得更口语化。Word 稿给出带修订痕迹的副本，另给前后对照。命中只说明句子有常见套路，不能证明是不是 AI 写的；结果仅供参考，请通读后再用。
 
-![PlainTone 中文去 AI 味演示](https://www.zhiyuanv.com/gifs/concept-plaintone-zh.gif)
+![去AI味·PlainTone 真实界面演示](https://www.zhiyuanv.com/gifs/demo-plaintone-zh.gif)
 
 ## Install
 
