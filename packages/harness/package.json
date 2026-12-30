@@ -1,6 +1,6 @@
 {
   "name": "dsh-ai-humanizer-chinese-rewrite-plaintone",
-  "version": "0.3.26",
+  "version": "0.3.27",
   "description": "AI humanizer and Chinese copywriting rewrite: flag machine-written sentences and clichés locally, rewrite only flagged lines to polish style while locking numbers, quotes and names, and export tracked-changes Word.",
   "homepage": "https://zhiyuanv.com/plaintone.html",
   "repository": {

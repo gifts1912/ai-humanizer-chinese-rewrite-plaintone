@@ -9,7 +9,7 @@
       "name": "plaintone",
       "source": "./packages/claude-plugin",
       "description": "AI humanizer and Chinese rewrite: polish Chinese drafts by flagging machine-written sentences, saying why, and rewriting only those. Numbers, quotes and names are checked; exports Word with tracked changes. Detection runs locally.",
-      "version": "0.1.0",
+      "version": "0.3.27",
       "author": {
         "name": "Zhiyuan Vision",
         "email": "contact@zhiyuanv.com",
@@ -43,5 +43,5 @@
       ]
     }
   ],
-  "version": "0.3.26"
+  "version": "0.3.27"
 }
