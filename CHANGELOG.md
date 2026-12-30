@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.24 - 2026-12-30
+
+- Stop retries on account or balance errors and preserve progress for temporary failures.
+
 ## 0.3.22 (2026-12-29)
 
 - Upgrade bilingual ASO display name, search keywords, real-UI documentation, and DeepSeek Harness integration metadata.
